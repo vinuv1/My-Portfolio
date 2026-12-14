@@ -9,7 +9,7 @@ export const vinu = {
   careerObjective:
     "Passionate and results-oriented Frontend Developer with practical expertise in React.js, Tailwind CSS, JavaScript, and Java. Demonstrated ability to design and build responsive, accessible, and high-performance web applications. Highly motivated to collaborate with cross-functional teams, deliver scalable software solutions, and continuously enhance technical expertise.",
   skills: [
-    { group: "Programming Languages", items: ["Java", "SQL"] },
+    { group: "Programming Languages", items: ["Java", "SQL", "Python"] },
     { group: "Frontend", items: ["ReactJS", "Tailwind CSS", "HTML5", "CSS3", "JavaScript"] },
     { group: "Backend", items: ["Spring Boot", "RESTful APIs", "JDBC"] },
     { group: "Databases", items: ["MySQL"] },

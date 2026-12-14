@@ -33,5 +33,6 @@ src/
   - `public/assets/projects/number-plate-detection.webp`
   - `public/assets/projects/library-management.webp`
   - `public/assets/Vinu_V_Resume.pdf`
-  - `public/spider-emblem.svg`
+  - `public/assets/hero-emblem.webp`
+  - `public/favicon.png`
 # My-Portfolio

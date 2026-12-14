@@ -8,7 +8,6 @@ import { usePointerTilt } from "../depth/usePointerTilt.js";
 import SpiderWebBackground from "../fx/SpiderWebBackground.jsx";
 import { prefersReducedMotion, scrollToTarget } from "../fx/WebSense.js";
 import SectionHeading from "../components/SectionHeading.jsx";
-import SpiderEmblem from "../components/SpiderEmblem.jsx";
 
 gsap.registerPlugin(useGSAP);
 
@@ -103,18 +102,22 @@ export default function Intro({ entered }) {
           ref={heroGroupRef}
           className="relative z-10 max-w-[1200px] w-full mx-auto flex flex-col items-center text-center"
         >
-          {/* 1. Small emblem */}
+          {/* 1. Hero Spider Emblem */}
           <div
             ref={(el) => {
               fadeRefs.current[0] = el;
             }}
-            className="mb-5 p-3 rounded-full border border-white/10"
-            style={{
-              background: "rgba(11, 15, 34, 0.7)",
-              backdropFilter: "blur(12px)",
-            }}
+            className="mb-4"
           >
-            <SpiderEmblem size={42} withEyes strokeWidth={2.2} />
+            <img
+              src={ASSETS.heroEmblem}
+              alt=""
+              aria-hidden="true"
+              className="w-16 h-16 sm:w-20 sm:h-20 object-contain select-none"
+              style={{
+                filter: "drop-shadow(0 0 18px rgba(229, 32, 44, 0.38))",
+              }}
+            />
           </div>
 
           {/* 2. Giant extruded centered H1 "VINU V" */}

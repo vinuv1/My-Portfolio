@@ -5,7 +5,6 @@ import { FiDownload, FiMenu, FiX } from "react-icons/fi";
 import { ASSETS } from "../data/assets.js";
 import { vinu } from "../data/vinu.js";
 import { lockScroll, prefersReducedMotion, scrollToTarget, unlockScroll } from "../fx/WebSense.js";
-import SpiderEmblem from "./SpiderEmblem.jsx";
 
 export default function Header({ navItems, activeSection, visible = true }) {
   const [sheetOpen, setSheetOpen] = useState(false);
@@ -136,9 +135,14 @@ export default function Header({ navItems, activeSection, visible = true }) {
             className="flex items-center gap-2.5 shrink-0 pr-2 group"
             aria-label={`${vinu.name} — back to top`}
           >
-            <SpiderEmblem
-              size={28}
-              className="transition-transform duration-300 group-hover:scale-110"
+            <img
+              src={ASSETS.heroEmblem}
+              alt=""
+              aria-hidden="true"
+              className="w-8 h-8 object-contain transition-transform duration-300 group-hover:scale-110 select-none"
+              style={{
+                filter: "drop-shadow(0 0 10px rgba(229, 32, 44, 0.35))",
+              }}
             />
             <span
               className="lg:hidden font-bold uppercase tracking-wider text-base text-[var(--silk)]"
@@ -220,7 +224,12 @@ export default function Header({ navItems, activeSection, visible = true }) {
           >
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
-                <SpiderEmblem size={30} />
+                <img
+                  src={ASSETS.heroEmblem}
+                  alt=""
+                  aria-hidden="true"
+                  className="w-8 h-8 object-contain select-none"
+                />
                 <span
                   className="font-bold uppercase tracking-wider text-xl"
                   style={{ fontFamily: "var(--font-display)" }}
