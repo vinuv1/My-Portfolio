@@ -1,3 +1,5 @@
+import { ASSETS } from "./assets.js";
+
 export const vinu = {
   name: "VINU V",
   titleLine: "Frontend Developer | React.js Developer",
@@ -52,7 +54,7 @@ export const vinu = {
       title: "Smart AI Assist for Agriculture",
       tech: ["Python", "ML", "Flask", "React"],
       label: "VTU Major Project, 2025",
-      image: "/assets/projects/smart-ai-agriculture.webp",
+      image: ASSETS.projects.agriculture,
       bullets: [
         "Engineered an AI-powered agricultural advisory platform with crop recommendation, yield prediction, and real-time weather forecasting.",
         "Trained ML models on soil and climate datasets; integrated a weather API for actionable, data-driven decision support for farmers.",
@@ -62,7 +64,7 @@ export const vinu = {
       title: "Number Plate Detection System",
       tech: ["Python", "OpenCV", "TensorFlow", "Pytesseract"],
       label: "VTU Mini Project, 2024",
-      image: "/assets/projects/number-plate-detection.webp",
+      image: ASSETS.projects.anpr,
       bullets: [
         "Built an automated ANPR system with accurate plate detection and OCR-based character recognition; exported structured results to XML.",
       ],
@@ -71,7 +73,7 @@ export const vinu = {
       title: "Library Management System",
       tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
       label: "Academic DBMS Project",
-      image: "/assets/projects/library-management.webp",
+      image: ASSETS.projects.library,
       bullets: [
         "Designed a full-stack database-driven application for book inventory, user records, and transaction management.",
       ],
