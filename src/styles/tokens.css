@@ -1,0 +1,18 @@
+:root {
+  --bg: #05060f;
+  --surface: #0b0f22;
+  --red: #e5202c;
+  --red-text: #ff5a64;
+  --blue: #2457ff;
+  --silk: #eef1ff;
+  --muted: #a9b4d0;
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  --accent: var(--red);
+  --accent-2: var(--blue);
+  --white: var(--silk);
+
+  --font-display: "Oswald", Impact, sans-serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+}
